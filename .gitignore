@@ -1,0 +1,30 @@
+# ignora pasta .vscode
+.vscode/
+
+# ignora pasta .devcontainer
+.devcontainer/
+
+# ignora pasta build
+build/
+
+# ignora arquivos .old
+*.old
+
+# ignora o sdkconfig
+sdkconfig
+sdkconfig.defaults
+sdkconfig.defaults.*
+
+# Arquivos de cache e temporários
+.config
+*.o
+*.pyc
+*.orig
+__pycache__/
+
+.pytest_cache/
+dependencies.lock
+pytest_embedded_log/
+build_summary_*.xml
+app_info_*.txt
+size_info_*.txt
